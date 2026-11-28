@@ -1,0 +1,165 @@
+*{
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #0077d4;
+    background-color: #f5f7f8;
+}
+
+/*Cabecera principal*/
+header {
+    background-color: #0077d4;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+header h1 {
+    margin-top: 0;
+}
+
+/*Menu de navegacion*/
+nav ul{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    list-style: none;
+    padding: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #8bbeee;
+    text-decoration: underline;
+}
+
+/*Contenido princ*/
+main {
+    padding: 30px;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    border-radius: 6px;
+}
+
+section h2 {
+    color: #000000;;
+}
+
+/*Cita de la unesco*/
+blockquote {
+    border-left: 4px solid #000000;
+    background-color: rgba(236, 236, 236, 0.911);
+    margin: 20px 0;
+    padding: 15px 20px;
+    font-style: italic;
+    color: #0a3370;
+}
+
+/*Pie de pagina*/
+footer {
+    background-color: #0077d4;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/*Estilo de la tabla de bienes culturales*/
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: white;
+}
+
+caption {
+    color: #0a3370;
+    font-weight: bold;
+    font-size: 1.2rem;
+    padding: 15px;
+}
+
+thead {
+    background-color: #0077d4;
+    color: white;
+}
+
+th, td {
+    border: 1px solid #d5e4f2;
+    padding: 12px;
+    text-align: left;
+}
+
+tfoot {
+    background-color: #e8f3fc;
+    color: #0a3370;
+    font-weight: bold;
+}
+
+/*Estilo de la pagina de bienes naturales*/
+.llista-naturals {
+    padding-left: 30px;
+}
+
+.llista-naturals li {
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.llista-naturals li::marker{
+    color: #0077d4;
+}
+
+/*Imagen y descripc del bien natural*/
+.figura-natural {
+    margin: 25px 0 0;
+}
+
+.figura-natural img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px;
+}
+
+.figura-natural figcaption {
+    margin-top: 10px;
+    color: #0a3370;
+    font-style: italic;
+}
+
+/*Estilo de la pagina de recursos*/
+.llista-recursos li {
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.llista-recursos a {
+    color: #0a3370;
+}
+
+.llista-recursos a:hover {
+    color: #0077d4;
+    text-decoration: underline;
+}
+
+.seccio-video {
+    margin-top: 25px;
+}
+
+.seccio-video video {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin-top: 20px;
+}
